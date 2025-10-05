@@ -1,0 +1,32 @@
+reviews:
+  profile: chill
+  auto_review:
+    enabled: true                 # enable automatic reviews
+    base_branches:
+      - "dev"             # review PRs targeting dev
+  tools:
+    ruff:
+      enabled: true               # Python lint/format
+    flake8:
+      enabled: true
+    pylint:
+      enabled: false              # optional; enable if you want stricter checks
+    semgrep:
+      enabled: true               # security/bug patterns
+    gitleaks:
+      enabled: true               # secrets scan
+    osvScanner:
+      enabled: true               # dependency vulns
+
+  path_filters:
+    - "backend/**"
+    - ".coderabbit.yaml"
+    - "!migrations/**"            # ignore alembic migrations
+    - "!tests/**"                 # don’t review test files
+    - "!**/*.md"                  # skip markdown docs
+    - "!**/.venv/**"              # exclude virtualenvs to avoid noise
+# Note: Do NOT exclude all YAML to allow checks on CI/workflows and IaC.
+
+  changed_files_summary: true
+  collapse_walkthrough: false
+  review_status: false

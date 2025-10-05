@@ -1,0 +1,68 @@
+version: "3.9"
+
+services:
+  edumarkaz:
+    build:
+      context: .
+      dockerfile: ./edumarkaz_backend/Dockerfile
+    container_name: edumarkaz
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      - ENV=prod
+      - WORKERS=4
+    depends_on:
+      - redis
+
+  edumanage:
+    build:
+      context: .
+      dockerfile: ./edumanage_backend/Dockerfile
+    container_name: edumanage
+    ports:
+      - "8001:8001"
+    env_file: .env
+    environment:
+      - ENV=prod
+      - WORKERS=2
+    depends_on:
+      - redis
+
+  eduquiz:
+    build:
+      context: .
+      dockerfile: ./eduquiz_backend/Dockerfile
+    container_name: eduquiz
+    ports:
+      - "8002:8002"
+    env_file: .env
+    environment:
+      - ENV=prod
+      - WORKERS=1
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    restart: always
+    ports:
+      - "6379:6379"
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx
+    restart: always
+    volumes:
+      - ./infra/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "80:80"
+    depends_on:
+      - edumarkaz
+      - edumanage
+      - eduquiz
+
+networks:
+  default:
+    driver: bridge

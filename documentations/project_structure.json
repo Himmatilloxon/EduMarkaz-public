@@ -1,0 +1,551 @@
+{
+  "__files__": [
+    ".coderabbit.yaml",
+    ".dockerignore",
+    ".env",
+    "alembic.ini",
+    "docker-compose.yml",
+    "requirements.txt"
+  ],
+  "alembic": {
+    "__files__": [
+      "README",
+      "env.py",
+      "script.py.mako"
+    ],
+    "versions": {
+      "__files__": [
+        "1a4ed19a50d3_newdev.py",
+        "1d01c96a79fa_recreating_tables.py",
+        "2874520d0376_add_quiz_id_to_task.py",
+        "8e2e2e26f43e_create_tables.py"
+      ]
+    }
+  },
+  "bot": {
+    "__files__": [
+      "__init__.py",
+      "config.py",
+      "main.py",
+      "telegram_bot.py",
+      "telegram_helper_functions.py",
+      "webhook_router.py"
+    ]
+  },
+  "documentations": {
+    "__files__": [
+      "EDUMANAGE_GRAPHQL.md",
+      "EDUMANAGE_IMPLEMENTATION_SUMMARY.md",
+      "RELATIONSHIP_AUDIT_REPORT.md",
+      "SCHEMA_FIXES_SUMMARY.md",
+      "SCHEMA_MAP.md",
+      "project_structure.json",
+      "project_structure.yaml"
+    ],
+    "edumanage": {
+      "__files__": [
+        "edumanage_auth.md",
+        "edumanage_center.md",
+        "edumanage_course.md",
+        "edumanage_group.md",
+        "edumanage_schedule.md",
+        "edumanage_session.md",
+        "edumanage_stu_attendance.md",
+        "edumanage_student.md",
+        "edumanage_task_submission.md",
+        "edumanage_tasks.md",
+        "edumanage_tea_attendance.md",
+        "edumanage_teacher.md"
+      ]
+    }
+  },
+  "edumanage_backend": {
+    "__files__": [
+      "Dockerfile",
+      "__init__.py",
+      "gunicorn.conf.py",
+      "main.py"
+    ],
+    "app": {
+      "__files__": [
+        "__init__.py",
+        "main_schema.py",
+        "schema.py"
+      ],
+      "core": {
+        "__files__": [
+          "__init__.py",
+          "app_factory.py",
+          "lifespan.py"
+        ]
+      },
+      "cruds": {
+        "__files__": [
+          "__init__.py",
+          "course.py",
+          "education_center.py",
+          "group.py",
+          "schedule.py",
+          "session.py",
+          "student.py",
+          "student_attendance.py",
+          "task.py",
+          "task_submission.py",
+          "teacher.py",
+          "teacher_attendance.py"
+        ]
+      },
+      "models": {
+        "__files__": [
+          "__init__.py",
+          "admin.py",
+          "app_version.py",
+          "associations.py",
+          "course.py",
+          "education_center.py",
+          "group.py",
+          "schedule.py",
+          "session.py",
+          "student.py",
+          "student_attendance.py",
+          "task.py",
+          "task_submission.py",
+          "teacher.py",
+          "teacher_attendance.py"
+        ]
+      },
+      "resolvers": {
+        "__files__": [
+          "__init__.py",
+          "auth.py",
+          "course.py",
+          "education_center.py",
+          "group.py",
+          "schedule.py",
+          "session.py",
+          "student.py",
+          "student_attendance.py",
+          "task.py",
+          "task_submission.py",
+          "teacher.py",
+          "teacher_attendance.py"
+        ]
+      },
+      "routers": {
+        "__files__": [
+          "__init__.py",
+          "graphql.py"
+        ]
+      },
+      "schemas": {
+        "__files__": [
+          "__init__.py",
+          "course.py",
+          "education_center.py",
+          "group.py",
+          "schedule.py",
+          "session.py",
+          "student.py",
+          "student_attendance.py",
+          "task.py",
+          "task_submission.py",
+          "teacher.py",
+          "teacher_attendance.py"
+        ]
+      },
+      "utils": {
+        "__files__": [
+          "__init__.py",
+          "session_generator.py"
+        ]
+      }
+    }
+  },
+  "edumarkaz_backend": {
+    "__files__": [
+      "Dockerfile",
+      "__init__.py",
+      "gunicorn.conf.py",
+      "main.py"
+    ],
+    "app": {
+      "__files__": [
+        "__init__.py"
+      ],
+      "configs": {
+        "__files__": [
+          "__init__.py",
+          "score_config.py"
+        ]
+      },
+      "core": {
+        "__files__": [
+          "__init__.py",
+          "app_factory.py",
+          "lifespan.py"
+        ]
+      },
+      "cruds": {
+        "__files__": [
+          "__init__.py",
+          "achievement.py",
+          "admin.py",
+          "app_version.py",
+          "chat.py",
+          "course.py",
+          "course_enrollment.py",
+          "education_center.py",
+          "file.py",
+          "follow.py",
+          "like.py",
+          "notification.py",
+          "parent.py",
+          "review.py",
+          "saved.py",
+          "sponsored.py",
+          "student.py",
+          "teacher.py",
+          "users.py"
+        ],
+        "billing": {
+          "__files__": [
+            "__init__.py",
+            "billing_plan.py",
+            "payment_application.py",
+            "subscription.py"
+          ]
+        },
+        "utils": {
+          "__files__": [
+            "__init__.py",
+            "shared.py"
+          ]
+        }
+      },
+      "models": {
+        "__files__": [
+          "__init__.py",
+          "achievement.py",
+          "admin.py",
+          "app_version.py",
+          "associations.py",
+          "course.py",
+          "course_enrollment.py",
+          "education_center.py",
+          "file.py",
+          "follow.py",
+          "like.py",
+          "notification.py",
+          "parent.py",
+          "review.py",
+          "saved.py",
+          "sponsored.py",
+          "student.py",
+          "teacher.py"
+        ],
+        "billing_mods": {
+          "__files__": [
+            "__init__.py",
+            "billing_plan.py",
+            "commission.py",
+            "payment_application.py",
+            "subscription.py",
+            "subscription_payment.py"
+          ]
+        },
+        "chat_models": {
+          "__files__": [
+            "__init__.py",
+            "chat.py",
+            "message.py"
+          ]
+        }
+      },
+      "routers": {
+        "__files__": [
+          "__init__.py",
+          "achievement.py",
+          "admin.py",
+          "app_version.py",
+          "chat.py",
+          "course.py",
+          "course_enrollment.py",
+          "education_center.py",
+          "file.py",
+          "follow.py",
+          "health.py",
+          "like.py",
+          "notification.py",
+          "parent.py",
+          "review.py",
+          "saved.py",
+          "sponsored.py",
+          "student.py",
+          "teacher.py",
+          "websocket.py"
+        ],
+        "billing": {
+          "__files__": [
+            "__init__.py",
+            "billing_plan.py",
+            "payment_application.py",
+            "subscription.py"
+          ]
+        }
+      },
+      "schemas": {
+        "__files__": [
+          "__init__.py",
+          "achievement.py",
+          "admin.py",
+          "app_version.py",
+          "course.py",
+          "course_enrollment.py",
+          "education_center.py",
+          "file.py",
+          "follow.py",
+          "like.py",
+          "notification.py",
+          "parent.py",
+          "review.py",
+          "saved.py",
+          "sponsored.py",
+          "student.py",
+          "teacher.py"
+        ],
+        "billing_mode": {
+          "__files__": [
+            "__init__.py",
+            "billing_plan.py",
+            "payment_application.py",
+            "subscription.py",
+            "subscription_payment.py"
+          ]
+        },
+        "chat_schemas": {
+          "__files__": [
+            "__init__.py",
+            "chat.py",
+            "message.py"
+          ]
+        }
+      },
+      "tasks": {
+        "__files__": [
+          "__init__.py",
+          "schedular.py"
+        ]
+      },
+      "utils": {
+        "__files__": [
+          "__init__.py",
+          "ranking.py",
+          "update_center_max_score.py"
+        ]
+      }
+    }
+  },
+  "eduquiz_backend": {
+    "__files__": [
+      "Dockerfile",
+      "__init__.py",
+      "gunicorn.conf.py",
+      "main.py"
+    ],
+    "app": {
+      "__files__": [
+        "__init__.py"
+      ],
+      "core": {
+        "__files__": [
+          "__init__.py",
+          "app_factory.py",
+          "lifespan.py"
+        ]
+      },
+      "cruds": {
+        "__files__": [
+          "__init__.py",
+          "quiz.py",
+          "quiz_attempt.py"
+        ]
+      },
+      "models": {
+        "__files__": [
+          "__init__.py",
+          "question.py",
+          "quiz.py",
+          "quiz_attempt.py"
+        ]
+      },
+      "routers": {
+        "__files__": [
+          "__init__.py",
+          "quiz.py"
+        ]
+      },
+      "schemas": {
+        "__files__": [
+          "__init__.py",
+          "question.py",
+          "quiz.py",
+          "quiz_attempt.py"
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "__files__": [
+      "__init__.py",
+      "export_structure.py"
+    ]
+  },
+  "shared": {
+    "__files__": [
+      "__init__.py",
+      "database.py",
+      "defaults.py",
+      "enums.py"
+    ],
+    "app": {
+      "__files__": [
+        "__init__.py"
+      ],
+      "cruds": {
+        "__files__": [
+          "__init__.py",
+          "auth.py",
+          "telegram_link.py"
+        ],
+        "geocode": {
+          "__files__": [
+            "__init__.py",
+            "api_key_usage.py",
+            "geocode_cashe.py"
+          ]
+        },
+        "utils": {
+          "__files__": [
+            "__init__.py",
+            "create_user.py",
+            "user_helpers.py"
+          ]
+        }
+      },
+      "models": {
+        "__files__": [
+          "__init__.py",
+          "loader.py"
+        ],
+        "auth": {
+          "__files__": [
+            "__init__.py",
+            "sms_verification.py",
+            "telegram_link_temp.py",
+            "users.py"
+          ]
+        },
+        "geocode": {
+          "__files__": [
+            "__init__.py",
+            "api_key_usage.py",
+            "geocode_cashe.py"
+          ]
+        }
+      },
+      "routers": {
+        "__files__": [
+          "__init__.py",
+          "api_key_usage.py",
+          "geocode.py"
+        ],
+        "auth": {
+          "__files__": [
+            "__init__.py",
+            "auth.py",
+            "telegram_link.py",
+            "users.py"
+          ]
+        }
+      },
+      "schemas": {
+        "__files__": [
+          "__init__.py",
+          "api_key_usage.py",
+          "geocode.py"
+        ],
+        "auth": {
+          "__files__": [
+            "__init__.py",
+            "login.py",
+            "sms_verification.py",
+            "users.py"
+          ]
+        }
+      }
+    },
+    "configs": {
+      "__files__": [
+        "__init__.py",
+        "logging_config.py"
+      ]
+    },
+    "core": {
+      "__files__": [
+        "__init__.py",
+        "app_utils.py",
+        "lifespan.py",
+        "redis.py"
+      ]
+    },
+    "extensions": {
+      "__files__": [
+        "__init__.py",
+        "debug_ext.py"
+      ]
+    },
+    "service": {
+      "__files__": [
+        "__init__.py",
+        "file_service.py",
+        "geocode_manager.py",
+        "geocoding_key_manager.py",
+        "google_maps.py"
+      ]
+    },
+    "tasks": {
+      "__files__": [
+        "__init__.py",
+        "schedular.py"
+      ]
+    },
+    "utils": {
+      "__files__": [
+        "__init__.py",
+        "env_loader.py",
+        "file_id_extractor.py",
+        "map_matching_util.py",
+        "normalize_unicode.py",
+        "notification_message.py",
+        "phone_utils.py",
+        "security.py",
+        "sms_utils.py"
+      ]
+    },
+    "websocket": {
+      "__files__": [
+        "__init__.py",
+        "status_manager.py",
+        "ws_manager.py"
+      ]
+    }
+  },
+  "tests": {
+    "__files__": [
+      "__init__.py",
+      "alembic.py",
+      "debug_alembic.py",
+      "debug_schema.py"
+    ]
+  }
+}

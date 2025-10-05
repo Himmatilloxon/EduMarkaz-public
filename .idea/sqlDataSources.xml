@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="881b26a8-dc80-4c15-b3b3-910ff77824fc" name="postgres@db.kqtfmrpjegkpkdomiclf.supabase.co Mapping">
+      <data-sources db="bbf84f94-8a34-4bca-b3e7-b291436522d5" ddl="5b8eeb8d-4889-49f6-9d88-cb0805e044ca" />
+    </mapping>
+  </component>
+</project>
